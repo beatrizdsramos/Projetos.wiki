@@ -7,3 +7,10 @@ O Orientech é uma plataforma de orientação e motivação vocacional voltado e
 * Mapa das universidades
 * Entrevistas com profissionais de cada área
 * Fórum
+
+## Importância do projeto:
+Incentivar uma maior participação e inserção das mulheres no mercado de trabalho
+
+## Orientadores:
+* Kelly 
+* Lucas Miguel
